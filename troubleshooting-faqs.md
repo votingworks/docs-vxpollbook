@@ -1,6 +1,31 @@
+---
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # Troubleshooting FAQs
 
-#### Why isn't VxPollBook connecting to all the other VxPollBooks?
+This page suggests steps to take in response to common problems.
+
+#### 1. VxPollBook is not connecting to all the other VxPollBooks
 
 In the top bar, VxPollBook shows the number of connected VxPollBooks:
 
@@ -10,10 +35,24 @@ The number includes the current laptop and should match the total number of VxPo
 
 <figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-30T201731.715Z.png" alt="" width="375"><figcaption></figcaption></figure>
 
-#### VxPollBook says the printer is not connected, but it is connected!
+#### 2. VxPollBook shows "No Printer Detected"
 
-Confirm the printer is connected to power. Try disconnecting the printer USB cable from the laptop and reconnecting it. If it still is not detected, reboot the computer.
+Confirm all of the following:
 
-#### VxPollBook says the USB drive is not connected, but it is connected!
+* The printer is connected to the laptop
+* The printer is connected to power and shows a power indicator light
+* The printer is loaded with paper
+
+If all of the above are true but the printer is still not detected, try disconnecting and reconnecting its USB cable. If that does not work, reboot the computer.
+
+#### 3. VxPollBook is printing blank receipts
+
+The paper roll was probably installed upside down. Open the printer, flip the paper roll, and close the printer.
+
+#### 4. The barcode reader is not scanning barcodes
+
+Try disconnecting and reconnecting the barcode reader. If this does not work, reboot the computer.
+
+#### 5. VxPollBook shows that the USB drive is not connected, but it is connected
 
 Try disconnecting and reconnecting the USB drive. If this does not work, reboot the computer.
