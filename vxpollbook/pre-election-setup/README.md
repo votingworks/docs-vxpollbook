@@ -26,13 +26,13 @@ To configure VxPollBook:
 * [ ] Insert the USB drive with the poll book package, VxPollbook will automatically begin loading your list of voters
 * [ ] Select a precinct (not applicable for single precinct jurisdictions)
 
-<div><figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_50_39.432Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_54_05.415Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T19_02_37.862Z.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxpollbook-locked-unconfigured.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-unlock-enter-pin.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-unlock-remove-card.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
-<div><figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T23_17_33.888Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T23_17_42.965Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T23_17_16.895Z.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxpollbook-sa-unconfigured-insert-usb.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-configuring-from-usb.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-election-select-precinct.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 After configuration, you must select `Select Precinct...` and choose the precinct in which the poll book will be used. Each poll book can check in only voters whose addresses are in the  precinct selected.
 
-<figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_51_21.978Z.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vxpollbook-sa-election-screen.png" alt="" width="375"><figcaption></figcaption></figure>
 
 Now that one poll book is configured, configure the rest of the poll books over their local wireless network. We recommend [#configuring-as-an-election-manager](./#configuring-as-an-election-manager "mention"), which requires programming election manager cards first (see [#programming-smart-cards](./#programming-smart-cards "mention")).
 
@@ -48,7 +48,7 @@ Using an election manager card that was programmed for the election:
 * [ ] Select a precinct (not applicable for single precinct jurisdictions)
 * [ ] Repeat these steps on each VxPollBook laptop
 
-<div><figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_56_46.577Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T23_17_16.895Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_51_21.978Z.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxpollbook-em-configuring-from-network.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-election-select-precinct.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-election-screen.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Checking Network Details
 
@@ -60,7 +60,7 @@ To confirm that all your poll books are configured and connected, select the ant
 
 If there is only one precinct in your election, all poll books should show as `Synced`.&#x20;
 
-<div><figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-30T201759.363Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-30T201731.715Z.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxpollbook-sa-election-network-status-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-network-details-statuses.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Programming Smart Cards
 
@@ -72,17 +72,17 @@ For each election, you will create election manager and poll worker cards specif
 
 Simply insert the card of your choice and select the correct button for the card.
 
-<figure><img src="../.gitbook/assets/image (3).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-blank-card.png" alt="" width="375"><figcaption></figcaption></figure>
 
 When creating an election manager or system administrator card, the screen will show you a unique PIN for that card. Keep the PIN secure. When creating a poll worker card, the screen will simply confirm the card is created.
 
-<div><figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_52_02.759Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_52_20.605Z.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-em-programmed.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-pw-programmed.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Updating The Time
 
 For each election, verify the date time shown at the top of the screen is correct. If not select _`Settings`_ ,  _`Set Date and Time`_ , update the date and/or time, and select _`Save`_.&#x20;
 
-<div><figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_52_45.951Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_52_59.498Z.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxpollbook-sa-settings.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-set-date-and-time.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Absentee Mode
 

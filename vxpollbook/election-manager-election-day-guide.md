@@ -11,14 +11,14 @@ Election managers also have permissions to do the following, as necessary:
 * Toggling to and from absentee mode
 * Undoing check-ins if a voter was checked in accidentally
 * Reprinting check-in receipts
-* Flagging voters as inactive
+* Marking voters as inactive
 * Updating voter addresses (although poll workers typically handle this)
 
 ## Adding New Voters
 
 Election managers should navigate to the `Registration` tab to add newly registered voters. Enter the voter's information into the form. Only addresses associated with the precinct will be accepted. Select `Add Voter` to finish adding the voter. The printer will print a receipt with the details of the newly added voter.
 
-<div><figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T19_06_04.065Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T19_06_07.563Z.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-registration-filled.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-voter-added.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 {% hint style="info" %}
 Adding a voter is not equivalent to a check-in. **The voter still needs to be checked in by a poll worker.** Typically, the new voter takes their new voter receipt to the check-in line where it is eventually stapled to the check-in receipt.&#x20;
@@ -30,7 +30,7 @@ Election managers can navigate the full voter list under the `Voters` tab, where
 
 The voter will now appear under their updated name in search lists and on the check-in receipt.
 
-<div><figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_57_26.786Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T19_03_53.874Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T19_04_48.601Z.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voters-search-results.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-voter-details-update-name-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-update-name-filled.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Setting Absentee Mode
 
@@ -40,13 +40,13 @@ VxPollBook can be switched between precinct and absentee mode during election da
 
 To change modes, navigate to the `Election` tab and select `Absentee Mode` or `Precinct Mode` to switch.
 
-<div><figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_51_21.978Z (1).png" alt=""><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_51_27.331Z.png" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-election-screen.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-election-absentee-mode-highlighted.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Undoing Voter Check-Ins
 
 If a voter was incorrectly checked in due to poll worker error, an election manager can undo that voter check-in. From the voter's `Voter Details` page, tap `Undo Check-In`, provide a reason in the confirmation modal, and select `Undo Check-In` again to confirm. The printer will print a receipt with the details of the undone check-in.&#x20;
 
-<figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T19_04_30.194Z.png" alt="" width="375"><figcaption></figcaption></figure>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voter-details-undo-check-in-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-undo-check-in-modal-reason.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Deleting New Registrations
 
@@ -56,7 +56,7 @@ It is not possible to delete a registration if the voter is already checked in, 
 
 It is not possible to delete registrations that were added prior to election day.
 
-<div><figure><img src=".gitbook/assets/Screenshot-VxPollBook-2026-02-03T141313.556Z-deletable-voter.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/Screenshot-VxPollBook-2026-02-03T141323.847Z-delete-registration-modal.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voter-details-delete-registration-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-delete-registration-modal.png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Reprinting Check-In Receipts
 
@@ -64,12 +64,12 @@ Election managers can reprint voter check-in receipts. The most common reason yo
 
 Go to the `Voter` tab and navigate to the voter's `Voter Details` page. Select `Reprint Receipt`. The check-in receipt will reprint. It will clearly indicate that it is a reprinted receipt.
 
-<figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T19_03_53.874Z copy.png" alt="" width="375"><figcaption></figcaption></figure>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voter-details-reprint-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-check-in-receipt-reprinted.png" alt="" width="188"><figcaption></figcaption></figure></div>
 
-## Flagging Voters as Inactive
+## Marking Voters as Inactive
 
-In some cases, voters may be become inactive (e.g. pass away or become ineligible to vote) after the voter list is finalized and election is fully configured. When that happens, you may flag those voters as inactive in VxPollBook.&#x20;
+In some cases, voters may be become inactive (e.g. pass away or become ineligible to vote) after the voter list is finalized and election is fully configured. When that happens, you may mark those voters as inactive in VxPollBook.&#x20;
 
-Go to the `Voter` tab and navigate to the voter's `Voter Details` page. Select `Flag Voter as Inactive` and then select `Flag Inactive` to confirm.
+Go to the `Voter` tab and navigate to the voter's `Voter Details` page. Select `Mark Voter Inactive` and then select `Mark Voter Inactive` again to confirm.
 
-<div><figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_57_30.885Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_57_37.372Z.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/Screenshot-VxPollBook-2025-09-29T18_57_55.442Z.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voter-details-mark-inactive-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-mark-inactive-modal.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-voter-details-inactive.png" alt="" width="375"><figcaption></figcaption></figure></div>
