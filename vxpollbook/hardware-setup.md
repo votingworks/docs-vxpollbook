@@ -47,8 +47,8 @@ If the printer is turned on, it will automatically cut the excess paper after cl
 
 You can use VxPollBook's status bar, in the top right of the screen, to confirm everything is fully set up:
 
-<figure><img src=".gitbook/assets/all-green-status-highlighted-vxpollbook.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/vxpollbook-locked-status-bar-highlighted.png" alt="" width="375"><figcaption></figcaption></figure>
 
 If a component is not connected, you'll see a warning sign next to its icon. You can also confirm that the laptop is connected to power, the time is correct, and the number of connected poll books is correct.
 
-<div><figure><img src=".gitbook/assets/all-yellow-focus.png" alt="" width="524"><figcaption><p>Status bar with everything disconnected</p></figcaption></figure> <figure><img src=".gitbook/assets/all-green-focus.png" alt="" width="480"><figcaption><p>Status bar with everything connected</p></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/vxpollbook-status-bar-disconnected.png" alt="" width="678"><figcaption><p>Status bar with everything disconnected</p></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-status-bar-connected.png" alt="" width="594"><figcaption><p>Status bar with everything connected</p></figcaption></figure></div>

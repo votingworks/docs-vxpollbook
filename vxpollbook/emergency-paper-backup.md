@@ -2,11 +2,11 @@
 
 VxPollBook includes an emergency paper backup feature in case of catastrophic failure affecting a majority of poll books. A USB drive should be attached to VxPollBook at all times. If a USB drive is not connected, the top bar will show a warning icon next to the USB icon:
 
-<figure><img src=".gitbook/assets/Screenshot 2025-03-05 at 2.54.43 PM.png" alt="" width="110"><figcaption><p>USB Icon</p></figcaption></figure>
+<figure><img src=".gitbook/assets/vxpollbook-status-bar-no-usb.png" alt="" width="87"><figcaption><p>USB Icon</p></figcaption></figure>
 
 While the USB drive is connected, VxPollBook will export a PDF version of the voter checklist, formatted to meet New Hampshire requirements:
 
-<figure><img src=".gitbook/assets/Screenshot 2025-03-05 at 3.04.42 PM.png" alt="" width="563"><figcaption><p>Example Backup Voter Checklist Page</p></figcaption></figure>
+<figure><img src=".gitbook/assets/vxpollbook-backup-voter-checklist-page2.png" alt="" width="563"><figcaption><p>Example Backup Voter Checklist Page</p></figcaption></figure>
 
 The PDF can be directly printed from the USB drive at a high-speed color printer sold as an add-on for VxPollBook, specifically the HP Color LaserJet Enterprise M554dn.
 
