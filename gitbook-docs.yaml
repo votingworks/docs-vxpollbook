@@ -8,4 +8,4 @@ site:
       path: vxpollbook
       default: true
       content:
-        directory: ./vxpollbook
+        directory: ./
