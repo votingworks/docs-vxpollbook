@@ -275,7 +275,8 @@ into GitBook.
   heading as link text.
 - **PB-1203** A link to a VotingWorks source file on GitHub is pinned to the
   VxPollBook release tag the manual describes (`vxpollbook-v…`), never
-  `main`. A link to a repository itself needs no tag.
+  `main`. A link to a repository itself needs no tag. Exception: this
+  guide's link to its own source, `STYLE.md`, which stays on `main`.
 - **PB-1204** Vendor links go to the product page, without tracking or
   cart parameters.
 
@@ -329,7 +330,8 @@ Advice and reasons, not rules to flag.
   set; change them in both.
 - **Pinned links** (PB-1203). VxPollBook's source lives in the `vxsuite`
   repository, released under `vxpollbook-v…` tags, separately from
-  VxSuite's `v4.x` tags.
+  VxSuite's `v4.x` tags. This guide's link to `STYLE.md` stays on `main`
+  because `main` is where the guide is changed.
 - **Screenshots come from the gallery.** The screenshots workflow keeps
   files named by gallery ID current (PB-911). Highlighted captures carry a
   `highlight` field in the screenshot catalog, and new ones end in
