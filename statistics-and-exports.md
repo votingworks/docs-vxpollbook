@@ -18,13 +18,9 @@ In a general election, select `Dem`, `Rep`, or `Und` next to the "Voters" headin
 
 ### Primary Elections
 
-In a primary, select `Dem` or `Rep` in the top right of the page to see that party's check-ins and throughput chart.
+In a primary, select `Dem` or `Rep` in the top right of the page to see that party's check-ins and throughput chart. Undeclared voters have no check-in totals of their own, since each one chooses a party's primary. Select `Und` to see how many undeclared voters chose each party.
 
-<figure><img src=".gitbook/assets/vxpollbook-em-statistics-primary-dem-highlighted.png" alt="Statistics page for a primary with the Dem toggle in the top right highlighted" width="375"><figcaption></figcaption></figure>
-
-Undeclared voters have no check-in totals of their own, since each one chooses a party's primary. Select `Und` to see how many undeclared voters chose each party.
-
-<figure><img src=".gitbook/assets/vxpollbook-em-statistics-primary-und-highlighted.png" alt="Statistics page for a primary with the Und toggle highlighted, showing how many undeclared voters declared for each party" width="375"><figcaption></figcaption></figure>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-statistics-primary-dem-highlighted.png" alt="Statistics page for a primary with the Dem toggle in the top right highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-statistics-primary-und-highlighted.png" alt="Statistics page for a primary with the Und toggle highlighted, showing how many undeclared voters declared for each party" width="375"><figcaption></figcaption></figure></div>
 
 ## Print the Statistics Summary Receipt
 
@@ -52,10 +48,9 @@ To export the voter history:
 * [ ] Log in with an election manager card
 * [ ] Select `Voters` from the side menu
 * [ ] Select `Export Voter History`
-
-<figure><img src=".gitbook/assets/vxpollbook-em-voters-export-highlighted.png" alt="Voters page with the Export Voter History button highlighted" width="375"><figcaption></figcaption></figure>
-
 * [ ] If a USB drive isn't inserted, insert one
 * [ ] Select `Export`
 
-<figure><img src=".gitbook/assets/vxpollbook-em-export-voter-history-modal.png" alt="Export Voter History dialog saying the voter history will be exported to the inserted USB drive" width="375"><figcaption></figcaption></figure>
+After `Export` is selected, VxPollBook saves the voter history to the USB drive.
+
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voters-export-highlighted.png" alt="Voters page with the Export Voter History button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-export-voter-history-modal-export-highlighted.png" alt="Export Voter History dialog saying the voter history will be exported to the inserted USB drive, with the Export button highlighted" width="375"><figcaption></figcaption></figure></div>

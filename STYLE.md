@@ -172,9 +172,10 @@ GitBook site's style guide.
 - **PB-714** When a change adds to a screen the page already shows, replace
   that capture rather than add a second.
 - **PB-715** A screenshot shows a working setup: no warning signs, error
-  statuses or disconnected devices. Exception: where the text is about the
+  statuses or disconnected devices. Exceptions: where the text is about the
   problem (the troubleshooting page, the status bar with a part
-  disconnected).
+  disconnected), and a warning the procedure has yet to clear (the USB
+  drive icon before the step that inserts the USB drive).
 - **PB-716** The number of connected poll books next to the network icon
   fits the step: 1 while the first poll book is being configured, and one
   larger number (3) everywhere after.

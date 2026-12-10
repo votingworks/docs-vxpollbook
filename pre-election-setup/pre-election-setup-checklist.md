@@ -38,7 +38,7 @@ On each remaining poll book:
 
 On any poll book:
 
-* [ ] Select the network icon in the status bar to open the "Network Details" table
-* [ ] Confirm the number of poll books listed matches the number you set up
+* [ ] Confirm the number next to the network icon in the status bar matches the number of poll books you set up
+* [ ] Select the network icon to open the "Network Details" table
 * [ ] Confirm the hashes in the "Election" column match
 * [ ] Confirm the poll books in the same precinct show as "Synced" and the others show as "Different Precinct"

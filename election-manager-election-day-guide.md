@@ -22,11 +22,9 @@ Add voters who register on election day. VxPollBook accepts only addresses in th
 * [ ] Enter the voter's information
 * [ ] Select `Add Voter`
 
-<figure><img src=".gitbook/assets/vxpollbook-em-registration-filled.png" alt="Voter Registration form filled in with the new voter's name, address, and party" width="375"><figcaption></figcaption></figure>
+After `Add Voter` is selected, VxPollBook confirms that the voter has been added and prints a receipt with the new voter's details.
 
-A receipt with the new voter's details prints.
-
-<figure><img src=".gitbook/assets/vxpollbook-em-voter-added.png" alt="Voter Added screen confirming the voter has been added" width="375"><figcaption></figcaption></figure>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-registration-filled-add-voter-highlighted.png" alt="Voter Registration form filled in with the new voter's name, address, and party, with the Add Voter button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-voter-added.png" alt="Voter Added screen confirming the voter has been added" width="375"><figcaption></figcaption></figure></div>
 
 {% hint style="info" %}
 Adding a voter doesn't check them in: a poll worker still needs to check in the voter. Usually the voter takes the new voter receipt to the check-in line, where it's stapled to their check-in receipt.
@@ -37,19 +35,15 @@ Adding a voter doesn't check them in: a poll worker still needs to check in the 
 * [ ] Select `Voters` from the side menu
 * [ ] Scan the voter's driver's license or search for their name
 * [ ] Select `View Details` next to the voter
-
-<figure><img src=".gitbook/assets/vxpollbook-em-voters-search-results.png" alt="Voters page with search results, each voter showing a View Details button" width="375"><figcaption></figcaption></figure>
-
 * [ ] Select `Update Name`
-
-<figure><img src=".gitbook/assets/vxpollbook-em-voter-details-update-name-highlighted.png" alt="Voter Details page with the Update Name button highlighted" width="375"><figcaption></figcaption></figure>
-
 * [ ] Enter the new name
 * [ ] Select `Confirm Name Update`
 
-<figure><img src=".gitbook/assets/vxpollbook-em-update-name-filled.png" alt="Update Voter Name form with the new last name entered" width="375"><figcaption></figcaption></figure>
+After `Confirm Name Update` is selected, VxPollBook confirms the new name and prints a receipt with the name change. The voter now appears under their new name in searches and on their check-in receipt.
 
-A receipt with the name change prints. The voter now appears under their new name in searches and on their check-in receipt.
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voters-search-results-view-details-highlighted.png" alt="Voters page with search results and the first voter's View Details button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-voter-details-update-name-highlighted.png" alt="Voter Details page with the Update Name button highlighted" width="375"><figcaption></figcaption></figure></div>
+
+<div><figure><img src=".gitbook/assets/vxpollbook-em-update-name-filled-confirm-highlighted.png" alt="Update Voter Name form with the new last name entered and the Confirm Name Update button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-name-updated.png" alt="Voter Name Updated screen confirming the new name" width="375"><figcaption></figcaption></figure></div>
 
 ## Switch Between Precinct and Absentee Mode
 
@@ -67,15 +61,12 @@ If a poll worker checked in the wrong voter, undo the check-in.
 * [ ] Select `Voters` from the side menu
 * [ ] Find the voter and select `View Details`
 * [ ] Select `Undo Check-In`
-
-<figure><img src=".gitbook/assets/vxpollbook-em-voter-details-undo-check-in-highlighted.png" alt="Voter Details page for a checked-in voter with the Undo Check-In button highlighted" width="375"><figcaption></figcaption></figure>
-
 * [ ] Enter the reason for undoing the check-in
 * [ ] Select `Undo Check-In` to confirm
 
-<figure><img src=".gitbook/assets/vxpollbook-em-undo-check-in-modal-reason.png" alt="Undo Check-In dialog with a reason entered" width="375"><figcaption></figcaption></figure>
+After the check-in is undone, VxPollBook prints a receipt with the details of the undone check-in.
 
-A receipt with the details of the undone check-in prints.
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voter-details-undo-check-in-highlighted.png" alt="Voter Details page for a checked-in voter with the Undo Check-In button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-undo-check-in-modal-reason-confirm-highlighted.png" alt="Undo Check-In dialog with a reason entered and the Undo Check-In button highlighted" width="375"><figcaption></figcaption></figure></div>
 
 ## Delete a New Registration
 
@@ -84,12 +75,9 @@ If a new registration was added by mistake, delete it.
 * [ ] Select `Voters` from the side menu
 * [ ] Find the voter and select `View Details`
 * [ ] Select `Delete Registration`
-
-<figure><img src=".gitbook/assets/vxpollbook-em-voter-details-delete-registration-highlighted.png" alt="Voter Details page for a new registration with the Delete Registration button highlighted" width="375"><figcaption></figcaption></figure>
-
 * [ ] Select `Delete Registration` to confirm
 
-<figure><img src=".gitbook/assets/vxpollbook-em-delete-registration-modal.png" alt="Delete Registration dialog explaining the voter will be excluded from all counts" width="375"><figcaption></figcaption></figure>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voter-details-delete-registration-highlighted.png" alt="Voter Details page for a new registration with the Delete Registration button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-delete-registration-modal-confirm-highlighted.png" alt="Delete Registration dialog explaining the voter will be excluded from all counts, with the Delete Registration button highlighted" width="375"><figcaption></figcaption></figure></div>
 
 The deleted registration still appears in the election manager's voter list, but poll workers can't find it to check in, and it's removed from the statistics.
 
@@ -105,9 +93,9 @@ Reprint a check-in receipt when one didn't print, most often because the printer
 * [ ] Find the voter and select `View Details`
 * [ ] Select `Reprint Receipt`
 
-<figure><img src=".gitbook/assets/vxpollbook-em-voter-details-reprint-highlighted.png" alt="Voter Details page for a checked-in voter with the Reprint Receipt button highlighted" width="375"><figcaption></figcaption></figure>
+After `Reprint Receipt` is selected, VxPollBook prints the check-in receipt again, marked "Reprinted".
 
-The check-in receipt prints again, marked "Reprinted".
+<figure><img src=".gitbook/assets/vxpollbook-em-voter-details-reprint-highlighted.png" alt="Voter Details page for a checked-in voter with the Reprint Receipt button highlighted" width="375"><figcaption></figcaption></figure>
 
 <figure><img src=".gitbook/assets/vxpollbook-check-in-receipt-reprinted.png" alt="Check-in receipt with REPRINTED at the top and bottom" width="188"><figcaption></figcaption></figure>
 
@@ -118,13 +106,10 @@ If a voter becomes ineligible after the voter list is final (e.g., the voter pas
 * [ ] Select `Voters` from the side menu
 * [ ] Find the voter and select `View Details`
 * [ ] Select `Mark Voter Inactive`
-
-<figure><img src=".gitbook/assets/vxpollbook-em-voter-details-mark-inactive-highlighted.png" alt="Voter Details page with the Mark Voter Inactive button highlighted" width="375"><figcaption></figcaption></figure>
-
 * [ ] Select `Mark Voter Inactive` to confirm
 
-<figure><img src=".gitbook/assets/vxpollbook-em-mark-inactive-modal.png" alt="Mark Voter Inactive dialog warning that any attempt to check in the voter will produce a warning" width="375"><figcaption></figcaption></figure>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voter-details-mark-inactive-highlighted.png" alt="Voter Details page with the Mark Voter Inactive button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-mark-inactive-modal-confirm-highlighted.png" alt="Mark Voter Inactive dialog warning that any attempt to check in the voter will produce a warning, with the Mark Voter Inactive button highlighted" width="375"><figcaption></figcaption></figure></div>
 
-The voter's "Voter Details" page now shows "Voter Inactive".
+After the voter is marked inactive, the voter's "Voter Details" page shows "Voter Inactive".
 
 <figure><img src=".gitbook/assets/vxpollbook-em-voter-details-inactive.png" alt="Voter Details page showing Voter Inactive" width="375"><figcaption></figcaption></figure>

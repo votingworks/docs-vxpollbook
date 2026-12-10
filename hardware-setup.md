@@ -57,7 +57,7 @@ Use the status bar in the top right of the screen to confirm everything is set u
 * [ ] Confirm the time is correct
 * [ ] Confirm the number next to the network icon matches the number of poll books you set up
 
-<figure><img src=".gitbook/assets/vxpollbook-locked-status-bar-highlighted.png" alt="Locked VxPollBook with the status bar highlighted" width="375"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/vxpollbook-locked-status-bar-highlighted.png" alt="Locked VxPollBook with the icons in the status bar highlighted" width="375"><figcaption></figcaption></figure>
 
 With everything connected, the status bar shows no warning signs:
 
