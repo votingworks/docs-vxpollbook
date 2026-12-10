@@ -11,7 +11,7 @@ Before you set up all of your poll books, ensure that you have enough outlets av
 * [ ] Plug the laptop charger USB-C end into the laptop
 * [ ] Open the laptop and press the power button in the top right
 
-<figure><img src=".gitbook/assets/laptop-power-indicator (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/photo-vxpollbook-laptop-power.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 ## Printer Setup
 
@@ -20,7 +20,7 @@ Before you set up all of your poll books, ensure that you have enough outlets av
 * [ ] Plug the printer power cable into the back of the printer in the leftmost port
 * [ ] Connect the printer USB cable into the back of the printer in the rightmost port
 
-<div><figure><img src=".gitbook/assets/printer_connections.jpg" alt="" width="188"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/printer_beside_laptop.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/photo-vxpollbook-printer-ports.jpg" alt="" width="188"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/photo-vxpollbook-printer-beside-laptop.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## USB Connections
 
@@ -30,7 +30,7 @@ Before you set up all of your poll books, ensure that you have enough outlets av
 * [ ] Plug the barcode scanner cable into the USB hub and place the barcode scanne atop the printer
 * [ ] (Optional) Plug the mouse into the USB hub
 
-<div><figure><img src=".gitbook/assets/insert-USB-drive.jpg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/IMG_3620 copy.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/photo-vxpollbook-usb-drive.jpg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/photo-vxpollbook-usb-hub.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Load Printer Paper
 
@@ -39,7 +39,7 @@ Before you set up all of your poll books, ensure that you have enough outlets av
 * [ ] Place the roll in the printer with the paper coming from the top of the roll toward you
 * [ ] Close the printer over the extended paper
 
-<div><figure><img src=".gitbook/assets/IMG_3294.jpeg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/IMG_3295.jpeg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/IMG_3296.jpeg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/photo-vxpollbook-paper-roll-tape.jpg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/photo-vxpollbook-open-printer.jpg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/photo-vxpollbook-paper-roll-loaded.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 If the printer is turned on, it will automatically cut the excess paper after closing the lid.
 

@@ -4,7 +4,7 @@
 
 To unlock the poll book, insert the poll worker card into the smart card reader on the left side of the laptop:
 
-<div><figure><img src=".gitbook/assets/IMG_3211.HEIC" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/IMG_3212.HEIC" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/photo-vxpollbook-insert-poll-worker-card.jpg" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/photo-vxpollbook-poll-worker-card-inserted.jpg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 After the card is fully inserted, the poll book will unlock and prompt you to remove the card. The poll book is now unlocked and can be used to process voters.
 
@@ -22,7 +22,7 @@ You're ready to start checking in voters if you've unlocked the poll book and se
 
 In most cases, you'll look up the voter by scanning the barcode on the back of the voter's driver's license. Hold the driver's license a few inches in front of the barcode scanner with the back of the license facing toward the scanner:
 
-<figure><img src=".gitbook/assets/IMG_3616 copy.jpg" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/photo-vxpollbook-scan-license.jpg" alt="" width="375"><figcaption></figcaption></figure>
 
 After the license is scanned, you'll hear a beep from the scanner. If the name on the license matches a registered voter, their information will appear on screen:
 
