@@ -1,64 +1,88 @@
 # Poll Worker Election Day Guide
 
-## Unlocking & Locking
+This guide covers what poll workers do on election day: unlocking VxPollBook and checking in voters.
 
-To unlock the poll book, insert the poll worker card into the smart card reader on the left side of the laptop:
+## Unlock and Lock VxPollBook
 
-<div><figure><img src=".gitbook/assets/IMG_3211.HEIC" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/IMG_3212.HEIC" alt="" width="375"><figcaption></figcaption></figure></div>
+To unlock VxPollBook:
 
-After the card is fully inserted, the poll book will unlock and prompt you to remove the card. The poll book is now unlocked and can be used to process voters.
+* [ ] Insert your poll worker card into the smart card reader on the left side of the laptop
+* [ ] When VxPollBook asks you to, remove the card
 
-<div><figure><img src=".gitbook/assets/vxpollbook-locked.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-unlock-remove-card.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-pw-check-in.png" alt="" width="375"><figcaption></figcaption></figure></div>
+After the card is removed, VxPollBook is unlocked and shows the "Voter Check-In" page, ready to check in voters.
 
-Anytime you step away from the poll book, select the `Lock Machine` button in the top right corner to log out.
+<div><figure><img src=".gitbook/assets/photo-vxpollbook-insert-poll-worker-card.jpg" alt="Hand inserting a poll worker card into the smart card reader on the left side of the laptop" width="375"><figcaption><p>Insert the poll worker card</p></figcaption></figure> <figure><img src=".gitbook/assets/photo-vxpollbook-poll-worker-card-inserted.jpg" alt="Poll worker card fully inserted into the smart card reader" width="375"><figcaption><p>Push the card all the way in</p></figcaption></figure></div>
 
-<figure><img src=".gitbook/assets/vxpollbook-pw-check-in-lock-machine-highlighted.png" alt="" width="375"><figcaption></figcaption></figure>
+<div><figure><img src=".gitbook/assets/vxpollbook-locked.png" alt="VxPollBook Locked screen asking for a card" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-unlock-remove-card.png" alt="Screen asking to remove the card to unlock VxPollBook" width="375"><figcaption></figcaption></figure></div>
 
-The poll book will also lock automatically after 30 minutes of inactivity.
+Whenever you step away from the poll book, select `Lock Machine` in the top right corner.
 
-## Voter Check-In
+<figure><img src=".gitbook/assets/vxpollbook-pw-check-in-lock-machine-highlighted.png" alt="Voter Check-In page with last name and first name search fields and the Lock Machine button highlighted" width="375"><figcaption></figcaption></figure>
 
-You're ready to start checking in voters if you've unlocked the poll book and see the `Voter Check-In` page.&#x20;
+VxPollBook also locks itself after 30 minutes without use.
 
-In most cases, you'll look up the voter by scanning the barcode on the back of the voter's driver's license. Hold the driver's license a few inches in front of the barcode scanner with the back of the license facing toward the scanner:
+## Check In a Voter
 
-<figure><img src=".gitbook/assets/IMG_3616 copy.jpg" alt="" width="375"><figcaption></figcaption></figure>
+Most voters are looked up by scanning the barcode on the back of their driver's license.
 
-After the license is scanned, you'll hear a beep from the scanner. If the name on the license matches a registered voter, their information will appear on screen:
+* [ ] Hold the driver's license a few inches in front of the barcode scanner, with the back of the license facing the scanner
 
-<figure><img src=".gitbook/assets/vxpollbook-pw-confirm-identity-scanned-id.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/photo-vxpollbook-scan-license.jpg" alt="Hand holding a driver's license in front of the barcode scanner on top of the receipt printer" width="188"><figcaption><p>Hold the back of the license to the scanner</p></figcaption></figure>
 
-After you've confirmed the voter's information according to your jurisdiction's rules and regulations, select `Confirm Check-In`. The screen will show that the check-in was successful and a check-in receipt will print, which can be provided to the voter.
+After the license is scanned, the scanner beeps. If the name on the license matches a registered voter, VxPollBook shows the voter's information.
 
-<div><figure><img src=".gitbook/assets/vxpollbook-pw-checked-in.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-check-in-receipt-printed.png" alt="" width="188"><figcaption></figcaption></figure></div>
+* [ ] Confirm the voter's information according to your jurisdiction's rules
+* [ ] Select `Confirm Check-In`
 
-{% hint style="warning" %}
-If the check-in receipt has a red stripe on the side, that means that the thermal paper roll is nearing its end. Ask your election manager to replace your printer's paper.
+After `Confirm Check-In` is selected, VxPollBook shows that the voter is checked in and prints a check-in receipt. Give the voter the receipt.
+
+<div><figure><img src=".gitbook/assets/vxpollbook-pw-confirm-identity-scanned-id-confirm-check-in-highlighted.png" alt="Confirm Voter Identity screen showing the voter's name, party, precinct, address, and voter ID, with the Confirm Check-In button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-pw-checked-in.png" alt="Voter Checked In screen with a checkmark" width="375"><figcaption></figcaption></figure></div>
+
+<figure><img src=".gitbook/assets/vxpollbook-check-in-receipt-printed.png" alt="Check-in receipt showing the time, the voter's name, party, address, precinct, and voter ID, and the receipt number" width="188"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+A red stripe on the side of the check-in receipt means the paper roll is almost out. Ask your election manager to replace it.
 {% endhint %}
 
-## Manual Voter Lookup
+## Look Up a Voter by Name
 
-If the voter does not use a driver's license as their method of identification, you will look up the voter manually. Type the voter's last and/or first name into the search bars to narrow the search results and find the voter in the list. Once you've identified the voter in the list, select `Start Check-In` to check them in.
+If the voter doesn't show a driver's license, look them up by name:
 
-<figure><img src=".gitbook/assets/vxpollbook-pw-search-results.png" alt="" width="375"><figcaption></figcaption></figure>
+* [ ] Type the voter's last name, first name, or both into the search fields
+* [ ] Find the voter in the list and select `Start Check-In`
+* [ ] If the voter shows an out-of-state driver's license, select `Out-of-State ID` and select the state
+* [ ] Confirm the voter's information and select `Confirm Check-In`
 
-If the voter used an out-of-state driver's license, you must indicate that by checking the `Out-of-State ID` checkbox and selecting the state. When scanning a driver's license, this field is filled automatically.&#x20;
+<div><figure><img src=".gitbook/assets/vxpollbook-pw-search-results-start-check-in-highlighted.png" alt="Voter Check-In page with search results and the first voter's Start Check-In button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-pw-confirm-identity-out-of-state-id-highlighted.png" alt="Confirm Voter Identity screen with the Out-of-State ID checkbox highlighted and Maine chosen as the state" width="375"><figcaption></figcaption></figure></div>
 
-<figure><img src=".gitbook/assets/vxpollbook-pw-confirm-identity-out-of-state-id.png" alt="" width="375"><figcaption></figcaption></figure>
+When you scan a license, VxPollBook fills in the out-of-state ID for you.
 
-## Address Updates
+## Update a Voter's Address
 
-If a voter's address has changed, you may update their address during check-in. Select `Update Domicile Address` on the voter's identification page to open an address update form. Enter the new address. Only addresses associated with the precinct will be accepted. Select `Confirm Domicile Address Update`  to confirm. An address update receipt will print and the poll book will return to the voter's identity page - **the voter still needs to be checked in** by selecting `Confirm Check-In`.
+If a voter's address has changed, update it during check-in. VxPollBook accepts only addresses in the poll book's precinct.
 
-<div><figure><img src=".gitbook/assets/vxpollbook-pw-confirm-identity-update-address-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-pw-update-address-filled.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-pw-confirm-identity-address-updated.png" alt="" width="375"><figcaption></figcaption></figure></div>
+* [ ] On the "Confirm Voter Identity" screen, select `Update Domicile Address`
+* [ ] Enter the new address
+* [ ] Select `Confirm Domicile Address Update`
+* [ ] Select `Return to Check-In`
+* [ ] Select `Confirm Check-In`
 
-{% hint style="warning" %}
-For voters with address updates, there will be at least **two** receipts - one for the address update and one for the check-in. Ask your election manager how to handle the address update receipts.
+After `Confirm Domicile Address Update` is selected, VxPollBook confirms the update and prints an address update receipt. The voter isn't checked in until you select `Confirm Check-In`.
+
+<div><figure><img src=".gitbook/assets/vxpollbook-pw-confirm-identity-update-address-highlighted.png" alt="Confirm Voter Identity screen with the Update Domicile Address button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-pw-update-address-filled-confirm-highlighted.png" alt="Update Voter Domicile Address form filled in with a new street address, with the Confirm Domicile Address Update button highlighted" width="375"><figcaption></figcaption></figure></div>
+
+<div><figure><img src=".gitbook/assets/vxpollbook-pw-address-updated.png" alt="Voter Domicile Address Updated screen with a checkmark and a Return to Check-In button" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-pw-confirm-identity-address-updated-confirm-check-in-highlighted.png" alt="Confirm Voter Identity screen showing the old address crossed out and the updated address beside it, with the Confirm Check-In button highlighted" width="375"><figcaption></figcaption></figure></div>
+
+{% hint style="info" %}
+A voter whose address changed gets at least two receipts: one for the address update and one for the check-in. Ask your election manager what to do with address update receipts.
 {% endhint %}
 
-## Primary Elections: Undeclared Voters
+## Check In an Undeclared Voter in a Primary
 
-In primary elections, there is one additional step in the check-in of undeclared voters. After confirming the voter's identity by selecting `Confirm Identity`, you'll be prompted to select the voter's choice of party. Select the correct party and then select `Confirm Check-In` .&#x20;
+In a primary, checking in an undeclared voter has one more step: recording the party whose ballot the voter chooses.
 
-<div><figure><img src=".gitbook/assets/vxpollbook-pw-confirm-identity-undeclared.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-pw-select-party-selected.png" alt="" width="375"><figcaption></figcaption></figure></div>
+* [ ] Select `Confirm Identity`
+* [ ] Select the voter's choice of party
+* [ ] Select `Confirm Check-In`
 
+<div><figure><img src=".gitbook/assets/vxpollbook-pw-confirm-identity-undeclared-confirm-identity-highlighted.png" alt="Confirm Voter Identity screen for an undeclared voter, with the Confirm Identity button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-pw-select-party-selected-confirm-check-in-highlighted.png" alt="Select Party screen with Democratic selected and the Confirm Check-In button highlighted" width="375"><figcaption></figcaption></figure></div>

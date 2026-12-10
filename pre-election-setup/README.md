@@ -1,98 +1,125 @@
 # Pre-Election Setup
 
-These instructions are also available in checklist form: [pre-election-setup-checklist.md](pre-election-setup-checklist.md "mention").
+Before each election, configure every poll book with the election's poll book package, program smart cards, and check that the poll books are connected. These steps are also available as the [Pre-Election Setup Checklist](pre-election-setup-checklist.md "mention").
 
-## The Poll Book Package
+## Get the Poll Book Package
 
-VxPollBook is configured with a "poll book package" provided by VotingWorks. Once your voter list is finalized, send your voter list and street list to VotingWorks support at [help@vx.support](mailto:help@vx.support). The support team will then create and send you a poll book package to configure your poll books. Copy the poll book package onto a USB drive.
+VxPollBook is configured with a poll book package from VotingWorks. Once your voter list is final:
+
+* [ ] Send your voter list and street list to VotingWorks support at [help@vx.support](mailto:help@vx.support)
+* [ ] Copy the poll book package VotingWorks sends you onto a USB drive
 
 ## Configure VxPollBook
 
-We recommend configuring one poll book as a system administrator using a USB drive and then configuring the rest of the poll books wirelessly as an election manager.
+VotingWorks recommends configuring one poll book from the USB drive as a system administrator, then configuring the rest over the poll books' wireless network as an election manager.
 
 {% hint style="info" %}
-You do not need to set up the printers and barcode scanners for configuration and smart card programming.&#x20;
+You don't need to set up the printers and barcode scanners to configure poll books or program smart cards.
 {% endhint %}
 
 ### Configure as a System Administrator
 
-Select any poll book to configure first. The unconfigured poll book will prompt you to insert a system administrator card to log in and then insert a USB drive with the poll book package received from VotingWorks.&#x20;
-
-To configure VxPollBook:
+Pick any poll book to configure first.
 
 * [ ] Insert your system administrator card
 * [ ] Enter your PIN
 * [ ] Remove your system administrator card
-* [ ] Insert the USB drive with the poll book package, VxPollbook will automatically begin loading your list of voters
-* [ ] Select a precinct (not applicable for single precinct jurisdictions)
 
-<div><figure><img src="../.gitbook/assets/vxpollbook-locked-unconfigured.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-unlock-enter-pin.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-unlock-remove-card.png" alt="" width="375"><figcaption></figcaption></figure></div>
+After the card is removed, VxPollBook asks for a USB drive.
 
-<div><figure><img src="../.gitbook/assets/vxpollbook-sa-unconfigured-insert-usb.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-configuring-from-usb.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-election-select-precinct.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxpollbook-locked-unconfigured.png" alt="Unconfigured VxPollBook asking for a system administrator or election manager card" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-unlock-enter-pin.png" alt="Enter Card PIN screen with a number pad" width="375"><figcaption></figcaption></figure></div>
 
-After configuration, you must select `Select Precinct...` and choose the precinct in which the poll book will be used. Each poll book can check in only voters whose addresses are in the  precinct selected.
+<div><figure><img src="../.gitbook/assets/vxpollbook-unlock-remove-card.png" alt="Screen asking to remove the card to unlock VxPollBook" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-unconfigured-insert-usb.png" alt="Election page asking for a USB drive containing a poll book package" width="375"><figcaption></figcaption></figure></div>
 
-<figure><img src="../.gitbook/assets/vxpollbook-sa-election-screen.png" alt="" width="375"><figcaption></figcaption></figure>
+* [ ] Insert the USB drive with the poll book package
 
-Now that one poll book is configured, configure the rest of the poll books over their local wireless network. We recommend [#configuring-as-an-election-manager](./#configuring-as-an-election-manager "mention"), which requires programming election manager cards first (see [#programming-smart-cards](./#programming-smart-cards "mention")).
+After the USB drive is inserted, VxPollBook automatically loads the poll book package. Once it finishes, the "Election" page shows your election.
 
-### Configuring as an Election Manager
+<figure><img src="../.gitbook/assets/vxpollbook-sa-election-select-precinct.png" alt="Election page after configuring, showing the election and a precinct dropdown that reads Select Precinct" width="375"><figcaption></figcaption></figure>
 
-Election managers can only configure VxPollBook by connecting to an already configured poll book. Set up the remaining VxPollBook laptops.
+If your election has more than one precinct, set the precinct this poll book will be used in. Each poll book can check in only voters whose addresses are in its precinct.
 
-Using an election manager card that was programmed for the election:
+* [ ] Select `Select Precinct...`
+* [ ] Select the precinct
 
-* [ ] Insert your election manager card
+<div><figure><img src="../.gitbook/assets/vxpollbook-sa-election-precinct-dropdown.png" alt="Election page with the precinct dropdown open, listing the precincts" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-election-screen.png" alt="Election page with Precinct 1 selected" width="375"><figcaption></figcaption></figure></div>
+
+The first poll book is now configured. Configure the rest over the network as an election manager, after you program election manager cards (see [Program Smart Cards](#program-smart-cards)).
+
+### Configure as an Election Manager
+
+An election manager configures a poll book by connecting to one that's already configured. On each remaining poll book:
+
+* [ ] Insert an election manager card programmed for this election
 * [ ] Enter your PIN
-* [ ] Remove your election manager card, VxPollbook will automatically begin loading your list of voters
-* [ ] Select a precinct (not applicable for single precinct jurisdictions)
-* [ ] Repeat these steps on each VxPollBook laptop
+* [ ] Remove your election manager card
 
-<div><figure><img src="../.gitbook/assets/vxpollbook-em-configuring-from-network.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-election-select-precinct.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-election-screen.png" alt="" width="375"><figcaption></figcaption></figure></div>
+After the card is removed, VxPollBook automatically loads the poll book package from the configured poll book. Once it finishes, the "Election" page shows your election.
 
-## Checking Network Details
+<figure><img src="../.gitbook/assets/vxpollbook-em-election-select-precinct.png" alt="Election page for an election manager after configuring, showing the election and a precinct dropdown that reads Select Precinct" width="375"><figcaption></figcaption></figure>
 
-To confirm that all your poll books are configured and connected, select the antenna icon at the top of the screen to open the `Network Details` table. After all machines are configured, confirm that:
+If your election has more than one precinct, set the precinct as you did on the first poll book:
 
-* [ ] The number of poll books matches the number you expect
-* [ ] The election hash (under `Election`) is the same for all poll books
-* [ ] The poll books from the same precinct show as `Synced` to each other
+* [ ] Select `Select Precinct...`
+* [ ] Select the precinct
 
-If there is only one precinct in your election, all poll books should show as `Synced`.&#x20;
+All of your poll books are now configured.
 
-<div><figure><img src="../.gitbook/assets/vxpollbook-sa-election-network-status-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-network-details-statuses.png" alt="" width="375"><figcaption></figcaption></figure></div>
+## Check Network Details
 
-## Programming Smart Cards
+Once every poll book is configured, confirm that they're all connected:
 
-{% hint style="warning" %}
-If you also use VotingWorks's voting system, you should program all of your cards at VxAdmin. Cards programmed at VxAdmin work with VxPollBook but not vice versa.
+* [ ] Confirm the number next to the network icon in the status bar matches the number of poll books you set up
+* [ ] Select the network icon to open the "Network Details" table, which lists the other poll books
+* [ ] Confirm the election hash in the "Election" column is the same for every poll book
+* [ ] Confirm the poll books in the same precinct show as "Synced"
+
+<div><figure><img src="../.gitbook/assets/vxpollbook-sa-election-network-status-highlighted.png" alt="Election page with the network icon in the status bar highlighted, showing 3 poll books connected" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-election-network-details-synced.png" alt="Network Details table listing two other poll books, both with the status Synced and the same election hash" width="375"><figcaption></figcaption></figure></div>
+
+If your election has only one precinct, every poll book should show as "Synced". Poll books set to another precinct show as "Different Precinct". For the other statuses, see [Troubleshooting FAQs](../troubleshooting-faqs.md "mention").
+
+## Program Smart Cards
+
+For each election, program election manager and poll worker cards for that election. You can program them at VxAdmin or at VxPollBook.
+
+{% hint style="info" %}
+If you also use VxSuite, program all of your cards at VxAdmin. Cards programmed at VxAdmin work with VxPollBook, but cards programmed at VxPollBook don't work with VxSuite.
 {% endhint %}
 
-For each election, you will create election manager and poll worker cards specifically for that election. Smart cards can be created quickly and easily with VxAdmin or VxPollBook by logging in with a system administrator card and selecting _`Smart Cards`_ from the side menu.
+* [ ] Log in with a system administrator card
+* [ ] Select `Smart Cards` from the side menu
+* [ ] Insert a blank card
+* [ ] Select `Program Election Manager Card`, `Program Poll Worker Card`, or `Program System Administrator Card`
+* [ ] For an election manager or system administrator card, record the PIN shown on screen and keep it secure
+* [ ] Remove the card
+* [ ] Repeat for each card
 
-Simply insert the card of your choice and select the correct button for the card.
+After the card is programmed, VxPollBook confirms the type of card and, for an election manager or system administrator card, shows the card's new PIN.
 
-<figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-blank-card.png" alt="" width="375"><figcaption></figcaption></figure>
+<div><figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-program-em-card-highlighted.png" alt="Smart Cards page with a blank card inserted and the Program Election Manager Card button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-em-programmed.png" alt="Smart Cards page confirming an election manager card was programmed and showing its new PIN" width="375"><figcaption></figcaption></figure></div>
 
-When creating an election manager or system administrator card, the screen will show you a unique PIN for that card. Keep the PIN secure. When creating a poll worker card, the screen will simply confirm the card is created.
+<div><figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-program-pw-card-highlighted.png" alt="Smart Cards page with a blank card inserted and the Program Poll Worker Card button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-pw-programmed.png" alt="Smart Cards page confirming a poll worker card was programmed" width="375"><figcaption></figcaption></figure></div>
 
-<div><figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-em-programmed.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-pw-programmed.png" alt="" width="375"><figcaption></figcaption></figure></div>
+## Check the Date and Time
 
-## Updating The Time
+For each election, check the date and time on each poll book:
 
-For each election, verify the date time shown at the top of the screen is correct. If not select _`Settings`_ ,  _`Set Date and Time`_ , update the date and/or time, and select _`Save`_.&#x20;
+* [ ] Confirm the date and time in the status bar are correct
 
-<div><figure><img src="../.gitbook/assets/vxpollbook-sa-settings.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-set-date-and-time.png" alt="" width="375"><figcaption></figcaption></figure></div>
+If they aren't correct, set them:
 
-## Absentee Mode
+* [ ] Select `Settings` from the side menu
+* [ ] Select `Set Date and Time`
+* [ ] Set the date, time, and time zone
+* [ ] Select `Save`
 
-VxPollBook has an absentee mode for processing absentee ballots, in which all check-ins are tracked as absentee check-ins. Each poll book's mode can be toggled from precinct to absentee and vice versa at any time by an election manager. You may either:
+<div><figure><img src="../.gitbook/assets/vxpollbook-em-settings-set-date-and-time-highlighted.png" alt="Settings page with the Set Date and Time button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-em-set-date-and-time-save-highlighted.png" alt="Set Date and Time dialog with date, time, and time zone dropdowns and the Save button highlighted" width="375"><figcaption></figcaption></figure></div>
 
-* **Toggle back and forth on election day**
-  * Start election day in precinct mode to handle morning foot traffic
-  * Switch to absentee mode in the afternoon during slow times to process absentees
-  * Switch back to precinct mode before evening foot traffic
-* **Designate absentee poll book(s) ahead of time**
-  * During configuration, decide which poll books will process absentees and toggle the mode then
+## Plan for Absentee Mode
 
-We recommend toggling back and forth on election day to have more poll books available for precinct check-ins at peak traffic times, but either way will work. See [#setting-absentee-mode](../election-manager-election-day-guide.md#setting-absentee-mode "mention") in the [election-manager-election-day-guide.md](../election-manager-election-day-guide.md "mention") if you are unsure how to switch the mode.
+In absentee mode, VxPollBook records every check-in as an absentee check-in. An election manager can switch any poll book between precinct mode and absentee mode at any time. You can either:
+
+* **Switch modes during election day:** start in precinct mode for the morning rush, switch to absentee mode during the quiet afternoon to process absentee ballots, and switch back to precinct mode before the evening rush.
+* **Set aside absentee poll books ahead of time:** during configuration, decide which poll books will process absentee ballots and switch them to absentee mode then.
+
+VotingWorks recommends switching modes during election day, so that more poll books are available for precinct check-ins at the busiest times, but either way works. To switch modes, see [Switch Between Precinct and Absentee Mode](../election-manager-election-day-guide.md#switch-between-precinct-and-absentee-mode).

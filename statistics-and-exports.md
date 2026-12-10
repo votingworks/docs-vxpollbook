@@ -1,47 +1,56 @@
 # Statistics & Exports
 
+Election managers can see live check-in and registration statistics, print a statistics summary receipt, and export the voter history.
+
 ## Statistics Page
 
-Election managers can access the statistics screen, which shows real-time counts for check-ins and newly added voters. The page can be used during an election day to monitor turnout and at the end of an election to get numbers for mandated reporting:
+Select `Statistics` from the side menu to see live counts of check-ins and new voters. Use the page on election day to follow turnout, and after the polls close for the numbers you report.
 
-<figure><img src=".gitbook/assets/vxpollbook-em-statistics-general.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/vxpollbook-em-statistics-general.png" alt="Statistics page showing check-in totals, voter totals, and a precinct voter throughput chart" width="375"><figcaption></figcaption></figure>
 
-Use the toggle above the precinct voter throughput chart to view throughput data in different granularities — either 15 minute, 30 minute, or 1 hour intervals.
+Select `15m`, `30m`, or `1h` above the "Precinct Voter Throughput" chart to show check-ins in 15-minute, 30-minute, or 1-hour intervals.
 
 ### General Elections
 
-In general elections, you can view registered voter totals by party by using the toggle to the right of the `Voters` heading:
+In a general election, select `Dem`, `Rep`, or `Und` next to the "Voters" heading to see registered voters by party.
 
-<div><figure><img src=".gitbook/assets/vxpollbook-em-statistics-general-dem-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-statistics-general-rep-highlighted.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<figure><img src=".gitbook/assets/vxpollbook-em-statistics-general-dem-highlighted.png" alt="Statistics page for a general election with the Dem toggle next to Voters highlighted" width="375"><figcaption></figcaption></figure>
 
 ### Primary Elections
 
-In primary elections, there are also separate check-in statistics and throughput charts for each party. Use the toggle in the top right of the page to switch between statistics for each party. For undeclared voters, there's no dedicated check-in totals since undeclared voters are opting into one of the party primaries. Instead, you can see the number of undeclared voters who have declared for each party.
+In a primary, select `Dem` or `Rep` in the top right of the page to see that party's check-ins and throughput chart. Undeclared voters have no check-in totals of their own, since each one chooses a party's primary. Select `Und` to see how many undeclared voters chose each party.
 
-<div><figure><img src=".gitbook/assets/vxpollbook-em-statistics-primary-dem-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-statistics-primary-rep-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-statistics-primary-und-highlighted.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-statistics-primary-dem-highlighted.png" alt="Statistics page for a primary with the Dem toggle in the top right highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-statistics-primary-und-highlighted.png" alt="Statistics page for a primary with the Und toggle highlighted, showing how many undeclared voters declared for each party" width="375"><figcaption></figcaption></figure></div>
 
-## Statistics Summary Receipt
+## Print the Statistics Summary Receipt
 
-You may print all the election's summary statistics with the `Print All` button in the top right corner of the statistics screen when the thermal receipt printer is attached. We recommend printing the receipt after the close of polls to help with end-of-night reconciliation. The statistics summary receipt contains a couple of additional statistics, like the count of name changes and address changes, that do not appear on the statistics page.
+The statistics summary receipt has all of the election's statistics, plus a few counts the page doesn't show, such as name changes and address changes. VotingWorks recommends printing it after the polls close to help with end-of-night reconciliation.
 
-<div><figure><img src=".gitbook/assets/vxpollbook-statistics-receipt-general-printed.png" alt="" width="283"><figcaption><p>General Election Statistics</p></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-statistics-receipt-primary-printed.png" alt="" width="283"><figcaption><p>Primary Election Statistics</p></figcaption></figure></div>
+* [ ] With the receipt printer connected, select `Print All` in the top right corner of the "Statistics" page
 
-## Voter History Export
+<div><figure><img src=".gitbook/assets/vxpollbook-statistics-receipt-general-printed.png" alt="Statistics summary receipt for a general election, with imported, added, and total voters by party, check-ins, and other counts" width="283"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-statistics-receipt-primary-printed.png" alt="Statistics summary receipt for a primary, which adds each party's check-ins and the party choices of undeclared voters" width="283"><figcaption></figcaption></figure></div>
 
-Under the `Voters` tab, election managers have an option to export a voter history file which is a `.csv` file containing the list of all check-ins. The list also indicates:
+## Export the Voter History
 
-* Whether or not the check-in was absentee
+The voter history is a comma-separated values (CSV) file listing every check-in, often used to move check-in data to another system. For each check-in, it shows:
+
+* Whether the check-in was absentee
 * Whether the voter was newly registered
-* Whether the voter had an address change
-* Whether the voter had a name change
-* The state of the driver's license, if out-of-state
-* The party choice for undeclared voters in a primary
-* The time of check-in
+* Whether the voter's address changed
+* Whether the voter's name changed
+* The state of the driver's license, if out of state
+* The party an undeclared voter chose in a primary
+* The time of the check-in
 * The voter's name, address, and voter ID
 
-The export is often useful for transferring check-in data to another system.
+To export the voter history:
 
-To export the file, log in as an election manager, navigate to the `Voters` tab, and select `Export Voter History`. Insert a USB drive if you have not already and select `Export`.&#x20;
+* [ ] Log in with an election manager card
+* [ ] Select `Voters` from the side menu
+* [ ] Select `Export Voter History`
+* [ ] If a USB drive isn't inserted, insert one
+* [ ] Select `Export`
 
-<div><figure><img src=".gitbook/assets/vxpollbook-em-voters-export-highlighted.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-export-voter-history-modal.png" alt="" width="375"><figcaption></figcaption></figure></div>
+After `Export` is selected, VxPollBook saves the voter history to the USB drive.
 
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voters-export-highlighted.png" alt="Voters page with the Export Voter History button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-export-voter-history-modal-export-highlighted.png" alt="Export Voter History dialog saying the voter history will be exported to the inserted USB drive, with the Export button highlighted" width="375"><figcaption></figcaption></figure></div>

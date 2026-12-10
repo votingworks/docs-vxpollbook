@@ -1,37 +1,43 @@
 # Emergency Paper Backup
 
-VxPollBook includes an emergency paper backup feature in case of catastrophic failure affecting a majority of poll books. A USB drive should be attached to VxPollBook at all times. If a USB drive is not connected, the top bar will show a warning icon next to the USB icon:
+VxPollBook keeps a paper backup of the voter checklist ready on its USB drive, for use if most of the poll books fail. Keep a USB drive in each poll book at all times. If there's no USB drive, the status bar shows a warning sign next to the USB icon:
 
-<figure><img src=".gitbook/assets/vxpollbook-status-bar-no-usb.png" alt="" width="87"><figcaption><p>USB Icon</p></figcaption></figure>
+<figure><img src=".gitbook/assets/vxpollbook-status-bar-no-usb.png" alt="USB icon in the status bar with a warning sign" width="87"><figcaption></figcaption></figure>
 
-While the USB drive is connected, VxPollBook will export a PDF version of the voter checklist, formatted to meet New Hampshire requirements:
+{% hint style="info" %}
+If your jurisdiction keeps a paper voter checklist in parallel with VxPollBook, you don't need the emergency paper backup. In that case you don't need to keep a USB drive in each poll book, and a warning sign next to the USB icon is OK.
+{% endhint %}
 
-<figure><img src=".gitbook/assets/vxpollbook-backup-voter-checklist-page2.png" alt="" width="563"><figcaption><p>Example Backup Voter Checklist Page</p></figcaption></figure>
+While a USB drive is inserted, VxPollBook exports the voter checklist to it as a PDF, formatted to meet New Hampshire requirements:
 
-The PDF can be directly printed from the USB drive at a high-speed color printer sold as an add-on for VxPollBook, specifically the HP Color LaserJet Enterprise M554dn.
+<figure><img src=".gitbook/assets/vxpollbook-backup-voter-checklist-page2.png" alt="A page of the backup voter checklist, listing voters with party, address, voter ID, and barcode columns and a checkbox for each" width="563"><figcaption></figcaption></figure>
 
-Larger jurisdictions may use two printers, to allow printing both halves of the checklist in parallel, while smaller jurisdictions will use only one.
+Print the PDF straight from the USB drive at the HP Color LaserJet Enterprise M554dn, a high-speed color printer sold as an add-on for VxPollBook. Larger jurisdictions may use two printers, to print the two halves of the checklist at the same time; smaller jurisdictions use one.
 
-## Pre-Election Preparation
+## Prepare the Printers
 
-For each printer:
+Before the election, for each printer:
 
-1. Set up the printer on a table near your polling place
-2. Connect and power on the printer
-3. Set the printing to default to one-sided
-4. Load printer tray with paper
-5. Print a test page
+* [ ] Set up the printer on a table near your polling place
+* [ ] Plug in the printer and turn it on
+* [ ] Set the printer to print one-sided by default
+* [ ] Load paper in the printer's tray
+* [ ] Print a test page
 
-## Emergency Printing Procedure
+## Print the Backup Checklist
 
-Specific procedures will vary from jurisdiction to jurisdiction, but generally:
+Procedures vary by jurisdiction, but in general:
 
-1. Remove the USB drive from one of the VxPollBooks
-2. Repeat the following for each printer:
-   1. Insert the USB drive into the USB port
-   2. Select "USB Drive" on screen
-   3. Select the name of the backup checklist. If using multiple printers, select _part\_1\_backup\_voter\_checklist.pdf_ for the first printer, _part\_2\_backup\_voter\_checklist.pdf_ for the second printer, and so on.
-   4. Select "Print"
-3. While printing, watch the printer(s) for any notifications that extra paper needs to be loaded
-4. Once printed, split up the printed checklist according to the appropriate alphabetical splits
-5. Find all receipts with a receipt number higher than the receipt number in the top right corner of the checklist. Manually update the checklist with the information on these receipts.
+1. **Get the USB drive:**
+   * [ ] Remove the USB drive from one of the poll books
+2. **At each printer:**
+   * [ ] Insert the USB drive into the printer's USB port
+   * [ ] Select `USB Drive` on the printer's screen
+   * [ ] Select the backup checklist file: with more than one printer, `part_1_backup_voter_checklist.pdf` at the first printer, `part_2_backup_voter_checklist.pdf` at the second, and so on
+   * [ ] Select `Print`
+3. **While the checklist prints:**
+   * [ ] Watch the printers for prompts to load more paper
+4. **Bring the checklist up to date:**
+   * [ ] Split the printed checklist at your alphabetical breaks
+   * [ ] Find every receipt with a receipt number higher than the one in the top right corner of the checklist
+   * [ ] Update the checklist by hand with the information on those receipts

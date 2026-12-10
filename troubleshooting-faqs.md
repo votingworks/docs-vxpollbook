@@ -23,36 +23,38 @@ layout:
 
 # Troubleshooting FAQs
 
-This page suggests steps to take in response to common problems.
+This page suggests steps to take for common problems.
 
-#### 1. VxPollBook is not connecting to all the other VxPollBooks
+## VxPollBook Isn't Connected to All the Other Poll Books
 
-In the top bar, VxPollBook shows the number of connected VxPollBooks:
+The number next to the network icon in the status bar is how many poll books are connected, including this one. It should match the number of poll books in use.
 
-<figure><img src=".gitbook/assets/vxpollbook-status-bar-network.png" alt="" width="70"><figcaption><p>Network Icon</p></figcaption></figure>
+<figure><img src=".gitbook/assets/vxpollbook-status-bar-network.png" alt="Network icon in the status bar with the number 3" width="70"><figcaption></figcaption></figure>
 
-The number includes the current laptop and should match the total number of VxPollBooks in use. If the number is lower than expected, your poll books may be too far apart. Select the network icon to see which poll books are detected and which are not. If your poll books are close together (within 25 yards and unobstructed by walls) but still not seeing each other - or if there is a warning icon next to the network icon - select the network icon and then select `Reset Network` . Wait a minute for VxPollBook to reconnect. If the number is still not what you expect, restart the laptop.
+If the number is lower, the poll books may be too far apart. Select the network icon to see which poll books are connected and which aren't.
 
-<figure><img src=".gitbook/assets/vxpollbook-network-details-statuses.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/vxpollbook-network-details-statuses.png" alt="Network Details table listing poll books with the statuses Synced, Different Precinct, Lost Connection, Powered Off, and Incompatible Machine" width="375"><figcaption></figcaption></figure>
 
-#### 2. VxPollBook shows "No Printer Detected"
+If the poll books are close together (within 25 yards, with no walls between them) and still don't see each other, or there's a warning sign next to the network icon, select the network icon and select `Reset Network`. Wait a minute for the poll books to reconnect. If the number still isn't what you expect, restart the laptop.
+
+## VxPollBook Shows "No Printer Detected"
 
 Confirm all of the following:
 
 * The printer is connected to the laptop
-* The printer is connected to power and shows a power indicator light
-* The printer is loaded with paper
+* The printer is plugged in and its power light is on
+* The printer has paper
 
-If all of the above are true but the printer is still not detected, try disconnecting and reconnecting its USB cable. If that does not work, reboot the computer.
+If they're all true and the printer still isn't detected, unplug its USB cable and plug it back in. If that doesn't work, restart the laptop.
 
-#### 3. VxPollBook is printing blank receipts
+## VxPollBook Prints Blank Receipts
 
-The paper roll was probably installed upside down. Open the printer, flip the paper roll, and close the printer.
+The paper roll is probably in upside down. Open the printer, turn the roll over, and close the printer.
 
-#### 4. The barcode reader is not scanning barcodes
+## The Barcode Scanner Doesn't Scan Barcodes
 
-Try disconnecting and reconnecting the barcode reader. If this does not work, reboot the computer.
+Unplug the barcode scanner and plug it back in. If that doesn't work, restart the laptop.
 
-#### 5. VxPollBook shows that the USB drive is not connected, but it is connected
+## VxPollBook Says the USB Drive Isn't Connected When It Is
 
-Try disconnecting and reconnecting the USB drive. If this does not work, reboot the computer.
+Remove the USB drive and insert it again. If that doesn't work, restart the laptop.
