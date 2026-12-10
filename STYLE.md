@@ -19,9 +19,14 @@ cite it. IDs are permanent: a new rule takes the next free number in its
 section, and a removed rule's ID is never reused. Each rule states one
 thing; an exception is part of the rule. The Guidance section at the end
 explains the reasons behind rules and covers judgment calls; it is advice,
-not something to flag. Claude and GitBook's Agent both review against this
-file, which is the only copy: after changing it, re-import it into the
-GitBook site's style guide.
+not something to flag.
+
+**Where this guide lives.** Its source is
+[`STYLE.md`](https://github.com/votingworks/docs-vxpollbook/blob/main/STYLE.md)
+in the `docs-vxpollbook` repository, which Claude reviews against. The
+GitBook site's style guide, which GitBook's Agent reviews against, is an
+import of that file. Change the guide in the repository, then re-import it
+into GitBook.
 
 ## Voice and Tone
 
