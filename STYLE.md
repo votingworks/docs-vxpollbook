@@ -83,8 +83,10 @@ GitBook site's style guide.
 - **PB-402** No closing period on a checkbox item.
 - **PB-403** Options and alternatives (ways to do something, when to use
   absentee mode) are prose or a bulleted list, not checkboxes.
-- **PB-404** A result is not a checkbox item: state it in a plain sentence
-  after the step it follows. "A check-in receipt prints."
+- **PB-404** A result is not a checkbox item: state it in a sentence after
+  the steps, tied to the action that causes it. "After the USB drive is
+  inserted, VxPollBook automatically loads the poll book package." Not a
+  bare "A receipt prints."
 - **PB-405** A procedure with phases is a numbered list of bold phase labels
   with the checkboxes nested under each: `1. **At each printer:**`.
 - **PB-406** A conditional step starts with the condition, without italics:
@@ -96,6 +98,16 @@ GitBook site's style guide.
   follows that next step.
 - **PB-409** Checklists have one H2 per phase, with checkbox items as in
   procedures.
+- **PB-410** Keep a procedure's steps together, and show its screens after
+  the steps and their result, not one after each step. Break the steps for
+  figures only where the screens would otherwise fill more than two rows.
+- **PB-411** Screens the reader sees one after another (a form and its
+  confirmation, a page and the dialog it opens) share a row, in the order
+  the reader sees them. A screen that ends one flow (the screen a login
+  leaves the reader on) belongs with that flow's row.
+- **PB-412** A step only some readers take (selecting a precinct in an
+  election with more than one) starts its own short procedure, so the
+  result before it is shown to every reader.
 
 ## User Interface
 
@@ -159,21 +171,27 @@ GitBook site's style guide.
   prose.
 - **PB-714** When a change adds to a screen the page already shows, replace
   that capture rather than add a second.
+- **PB-715** A screenshot shows a working setup: no warning signs, error
+  statuses or disconnected devices. Exception: where the text is about the
+  problem (the troubleshooting page, the status bar with a part
+  disconnected).
+- **PB-716** The number of connected poll books next to the network icon
+  fits the step: 1 while the first poll book is being configured, and one
+  larger number (3) everywhere after.
 
 ## Highlights
 
 - **PB-801** Highlight the control the step tells the reader to select.
 - **PB-802** At most one highlight per screenshot.
 - **PB-803** No highlight when the control is the screen's only control.
-- **PB-804** No highlight when the control is the one primary
-  (highest-weight) option of a dialog or full-screen prompt, such as
-  `Confirm Check-In` over `Cancel`. Exception: on the side menu and app
-  pages, highlight the control even when it is the primary button.
-- **PB-805** A dialog or prompt step that selects a lesser option, or one of
-  several buttons of equal weight, gets a highlight.
+- **PB-804** Highlight the control even when it is the primary
+  (highest-weight) button of its page, form, dialog or prompt, such as
+  `Add Voter` on the registration form or `Confirm Check-In` over `Cancel`.
 - **PB-806** No highlight on result screens or screens shown for reading.
   Exception: mark the one area of a result screen the text asks the reader
   to check (the network icon in the status bar).
+- **PB-807** A highlight outlines only the control or area it marks: the
+  status bar's icons, not the full width of the bar.
 
 ## Figure Markup
 
@@ -329,6 +347,17 @@ Advice and reasons, not rules to flag.
 - **Why photos and screenshots don't share rows:** VxPollBook screenshots
   are 16:10, and a 4:3 or 3:4 photo beside one renders at a different
   height.
+- **Steps first, then screens** (PB-410 to PB-412). A figure after every
+  step makes a procedure hard to follow at a glance and a page long. The
+  reader does the steps, then checks the row of screens against what they
+  see.
+- **Highlights on primary buttons** (PB-804). The user manual's guide
+  skipped the highlight on a dialog's one primary button, as obvious. The
+  highlight still helps: it ties the screenshot to the step that names the
+  button.
+- **Happy-path screenshots** (PB-715, PB-716). A warning sign in a
+  screenshot makes a reader with a working poll book wonder what's wrong,
+  and one with a real problem think it's normal.
 - **Receipts** (PB-903, PB-905). Receipts print on 3⅛ in paper, so a
   receipt image is tall and narrow; the widths keep its text readable
   without filling the page.
