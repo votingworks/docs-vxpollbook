@@ -41,7 +41,7 @@ Adding a voter doesn't check them in: a poll worker still needs to check in the 
 
 After `Confirm Name Update` is selected, VxPollBook confirms the new name and prints a receipt with the name change. The voter now appears under their new name in searches and on their check-in receipt.
 
-<div><figure><img src=".gitbook/assets/vxpollbook-em-voters-search-results-view-details-highlighted.png" alt="Voters page with search results and the first voter's View Details button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-voter-details-update-name-highlighted.png" alt="Voter Details page with the Update Name button highlighted" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src=".gitbook/assets/vxpollbook-em-voters-search-results-view-details-highlighted.png" alt="Voters page with the voter in the search results and the View Details button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-voter-details-update-name-highlighted.png" alt="Voter Details page with the Update Name button highlighted" width="375"><figcaption></figcaption></figure></div>
 
 <div><figure><img src=".gitbook/assets/vxpollbook-em-update-name-filled-confirm-highlighted.png" alt="Update Voter Name form with the new last name entered and the Confirm Name Update button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/vxpollbook-em-name-updated.png" alt="Voter Name Updated screen confirming the new name" width="375"><figcaption></figcaption></figure></div>
 

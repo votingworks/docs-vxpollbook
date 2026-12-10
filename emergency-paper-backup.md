@@ -4,6 +4,10 @@ VxPollBook keeps a paper backup of the voter checklist ready on its USB drive, f
 
 <figure><img src=".gitbook/assets/vxpollbook-status-bar-no-usb.png" alt="USB icon in the status bar with a warning sign" width="87"><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+If your jurisdiction keeps a paper voter checklist in parallel with VxPollBook, you don't need the emergency paper backup. In that case you don't need to keep a USB drive in each poll book, and a warning sign next to the USB icon is OK.
+{% endhint %}
+
 While a USB drive is inserted, VxPollBook exports the voter checklist to it as a PDF, formatted to meet New Hampshire requirements:
 
 <figure><img src=".gitbook/assets/vxpollbook-backup-voter-checklist-page2.png" alt="A page of the backup voter checklist, listing voters with party, address, voter ID, and barcode columns and a checkbox for each" width="563"><figcaption></figcaption></figure>

@@ -147,7 +147,8 @@ GitBook site's style guide.
   time it reaches that screen.
 - **PB-702** Every confirmation dialog for a destructive or irreversible
   action (unconfigure, undo a check-in, delete a registration, mark a voter
-  inactive, format a USB drive) gets a screenshot.
+  inactive) gets a screenshot. Exception: an action a reference page only
+  mentions (formatting a USB drive on the supply list).
 - **PB-703** Wherever the text says what "should" appear, a screenshot
   shows it.
 - **PB-704** Anything the reader has to read or compare (the "Network
