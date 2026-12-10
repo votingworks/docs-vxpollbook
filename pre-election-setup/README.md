@@ -96,9 +96,9 @@ If you also use VxSuite, program all of your cards at VxAdmin. Cards programmed 
 
 After the card is programmed, VxPollBook confirms the type of card and, for an election manager or system administrator card, shows the card's new PIN.
 
-<figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-program-em-card-highlighted.png" alt="Smart Cards page with a blank card inserted and the Program Election Manager Card button highlighted" width="375"><figcaption></figcaption></figure>
+<div><figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-program-em-card-highlighted.png" alt="Smart Cards page with a blank card inserted and the Program Election Manager Card button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-em-programmed.png" alt="Smart Cards page confirming an election manager card was programmed and showing its new PIN" width="375"><figcaption></figcaption></figure></div>
 
-<div><figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-em-programmed.png" alt="Smart Cards page confirming an election manager card was programmed and showing its new PIN" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-pw-programmed.png" alt="Smart Cards page confirming a poll worker card was programmed" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-program-pw-card-highlighted.png" alt="Smart Cards page with a blank card inserted and the Program Poll Worker Card button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxpollbook-sa-smart-cards-pw-programmed.png" alt="Smart Cards page confirming a poll worker card was programmed" width="375"><figcaption></figcaption></figure></div>
 
 ## Check the Date and Time
 
