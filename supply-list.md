@@ -1,35 +1,35 @@
 # Supply List
 
-The only required supplies for VxPollBook are:
+The only supplies VxPollBook needs are:
 
-* [ ] Thermal paper rolls
-* [ ] Security seals
-* [ ] USB drives (depending on your usage)
+* Thermal paper rolls
+* Security seals
+* USB drives, depending on how you use them
 
 ## Thermal Paper Rolls
 
-The thermal printer takes receipt rolls that are 3 1/8" wide. The maximum diameter for rolls is 3 1/4", which equates to lengths of 230' or 220'. These sizes are standard and available from a large number of vendors.
+The receipt printer takes thermal paper rolls 3⅛ in wide, up to 3¼ in in diameter, which is a 230 ft or 220 ft roll. These sizes are standard and sold by many vendors.
 
-We recommend [POSSupply.com](https://www.possupply.com/thermal-receipt-roll-paper/3-1-8-thermal-paper-rolls) as one potential vendor. They sell thermal paper rolls in a variety of colors. Purchase links:
+VotingWorks recommends [POSSupply.com](https://www.possupply.com/thermal-receipt-roll-paper/3-1-8-thermal-paper-rolls), which sells rolls in several colors:
 
-* [White - 50 Rolls](https://www.possupply.com/3-1-8-x-230-thermal-roll-paper-50-rolls-case?quantity=1\&custcol_autoreorder_frequency=5)
-* [Yellow - 50 Rolls](https://www.possupply.com/3-1-8-x-230-yellow-thermal-roll-paper-50-rolls-case-bpa-free)
-* [Green - 50 Rolls](https://www.possupply.com/3-1-8-x-230-green-thermal-roll-paper-50-rolls-case-bpa-free?quantity=1\&custcol_autoreorder_frequency=5)
+* [White, 50 rolls](https://www.possupply.com/3-1-8-x-230-thermal-roll-paper-50-rolls-case)
+* [Yellow, 50 rolls](https://www.possupply.com/3-1-8-x-230-yellow-thermal-roll-paper-50-rolls-case-bpa-free)
+* [Green, 50 rolls](https://www.possupply.com/3-1-8-x-230-green-thermal-roll-paper-50-rolls-case-bpa-free)
 
-Regardless of vendor, the lowest purchasable quantity is typically 50.&#x20;
+Most vendors sell at least 50 rolls at a time.
 
 ## Security Seals
 
-We recommend using the same seals you are using for your voting system to reduce the number of supplies you need to buy. If you're not using seals in your voting system, you can buy any heavy duty pull-tight seals from a reputable vendor, such as [seals.com](https://seals.com/heavy-duty-pull-tight-seals-model-9001/?sku=PLAS-9001-PRT-CU-GR-8\&gad_source=1\&gad_campaignid=20415733424\&gbraid=0AAAAADMynTxILryxQxTM7BMh-vqGgUoyn\&gclid=CjwKCAjwup3HBhAAEiwA7euZuq46vC0yfxX5A9GY5jwhdEpLJFPSh8jUN1qn3iPoFiT0nCIWvoR8NRoCcLsQAvD_BwE).&#x20;
+VotingWorks recommends using the same seals as your voting system, so you have fewer supplies to buy. If your voting system doesn't use seals, any heavy-duty pull-tight seal from a reputable vendor works, such as [seals.com](https://seals.com/heavy-duty-pull-tight-seals-model-9001/).
 
 ## USB Drives
 
-USB drives are provided by VotingWorks with the initial VxPollBook purchase. Depending on your jurisdiction's rules and regulations, you may either re-use the USB drives across elections or buy new USB drives for each election.
+VotingWorks provides USB drives with each VxPollBook purchase. Depending on your jurisdiction's rules, reuse them across elections or buy new USB drives for each election.
 
-We recommend the [SanDisk Ultra Flair USB 3.0 Flash Drive](https://shop.sandisk.com/products/usb-flash-drives/sandisk-ultra-flair-usb-3-0?sku=SDCZ73-064G-G46). Other flash drives will likely work but are not recommended.
+VotingWorks recommends the [SanDisk Ultra Flair USB 3.0 drive](https://shop.sandisk.com/products/usb-flash-drives/sandisk-ultra-flair-usb-3-0?sku=SDCZ73-064G-G46). Other USB drives will likely work but aren't recommended.
 
-If you choose to re-use the drives, you may clear them before an election by following these steps:
+To reuse a USB drive, clear it before the election:
 
-* [ ] log into VxPollBook as a system administrator
-* [ ] select `Settings`
-* [ ] select `Format USB Drive`
+* [ ] Log in to VxPollBook with a system administrator card
+* [ ] Select `Settings` from the side menu
+* [ ] Select `Format USB Drive`

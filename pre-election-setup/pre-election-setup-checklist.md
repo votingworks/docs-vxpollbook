@@ -1,41 +1,44 @@
 # Pre-Election Setup Checklist
 
-Use this checklist process to prepare VxPollBook for election day. To see detailed instructions, including screenshots, use the [.](./ "mention") instructions.
+Use this checklist to prepare VxPollBook for election day. For detailed steps with screenshots, see [Pre-Election Setup](README.md "mention").
 
-### Configuring First VxPollBook
+## Configure the First Poll Book
 
-* [ ] Copy the poll book package provided by VotingWorks onto a USB drive
-* [ ] Turn on VxPollBook
+* [ ] Copy the poll book package from VotingWorks onto a USB drive
+* [ ] Turn on the poll book
 * [ ] Log in with a system administrator card
 * [ ] Insert the USB drive
 * [ ] Confirm the election title and date are correct
-* [ ] Select a precinct (only if there are multiple precincts)
+* [ ] If your election has more than one precinct, select a precinct
 
-### Programming Smart Cards
+## Program Smart Cards
 
-If you are also using VotingWorks's voting system for this election, you should already have cards programmed from VxAdmin. Program any additional cards you need at VxAdmin.
+If you also use VxSuite for this election, you should already have cards programmed at VxAdmin. Program any additional cards you need at VxAdmin.
 
-Otherwise, proceed with programming cards at VxPollBook:
+Otherwise, program cards at VxPollBook:
 
-* [ ] Log in with a system administrator card (if not already logged in)
-* [ ] Select the `Smart Cards` tab from the side menu
-* [ ] For each election manager card - insert the card, program the card, and record the PIN
-* [ ] For each poll worker card - insert the card and program the card
+* [ ] Log in with a system administrator card, if you aren't already logged in
+* [ ] Select `Smart Cards` from the side menu
+* [ ] Insert a blank card
+* [ ] Program it as an election manager card or a poll worker card
+* [ ] For an election manager card, record its PIN
+* [ ] Repeat for each card
 
-### Configuring Other VxPollBooks
+## Configure the Other Poll Books
 
-For each of your remaining poll books:
+On each remaining poll book:
 
-* [ ] Turn on VxPollBook
-* [ ] Log in with the newly programmed election manager card
+* [ ] Turn on the poll book
+* [ ] Log in with one of the election manager cards you programmed
 * [ ] Confirm the election title and date are correct
-* [ ] Select a precinct (only if there are multiple precincts)
-* [ ] Confirm that the time at the top is correct&#x20;
+* [ ] If your election has more than one precinct, select a precinct
+* [ ] Confirm the time in the status bar is correct
 
-### Double Check Configurations
+## Check the Configuration
 
-On any poll book, open the network details menu by selecting the antennae at the top of the screen and verifying:
+On any poll book:
 
-* [ ] Number of poll books listed matches total number of poll books
-* [ ] The hashes in the `Election` column of the network details menu match
-* [ ] The poll books from the same precinct show as `Synced` whereas the other poll books show as `Different Precinct`
+* [ ] Select the network icon in the status bar to open the "Network Details" table
+* [ ] Confirm the number of poll books listed matches the number you set up
+* [ ] Confirm the hashes in the "Election" column match
+* [ ] Confirm the poll books in the same precinct show as "Synced" and the others show as "Different Precinct"
