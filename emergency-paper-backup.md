@@ -1,12 +1,12 @@
 # Emergency Paper Backup
 
-VxPollBook keeps a paper backup of the voter checklist ready on its USB drive, for use if most of the poll books fail. Keep a USB drive in each poll book at all times. If there's no USB drive, the status bar shows a warning sign next to the USB icon:
+{% hint style="info" %}
+If your jurisdiction maintains a paper voter checklist in parallel with VxPollBook, you don't need to follow the emergency paper backup procedures. In particular, you don't need a backup printer and you don't need to keep a USB drive in each poll book - a warning sign next to the USB icon is OK.
+{% endhint %}
+
+VxPollBook keeps a paper backup of the voter checklist ready on its USB drive, for use in an emergency where you need to fall back to a paper checklist. If there's no USB drive, the status bar shows a warning sign next to the USB icon:
 
 <figure><img src=".gitbook/assets/vxpollbook-status-bar-no-usb.png" alt="USB icon in the status bar with a warning sign" width="87"><figcaption></figcaption></figure>
-
-{% hint style="info" %}
-If your jurisdiction keeps a paper voter checklist in parallel with VxPollBook, you don't need the emergency paper backup. In that case you don't need to keep a USB drive in each poll book, and a warning sign next to the USB icon is OK.
-{% endhint %}
 
 While a USB drive is inserted, VxPollBook exports the voter checklist to it as a PDF, formatted to meet New Hampshire requirements:
 
