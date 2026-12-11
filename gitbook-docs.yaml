@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: VxPollBook
+  title: VxPollBook User Manual - v1.2.2
   structure:
     - type: space
       key: space-1
