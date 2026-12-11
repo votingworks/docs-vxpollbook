@@ -1,11 +1,11 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: VxPollBook User Manual - v1.2.2
+  title: VxPollBook User Manual
   structure:
     - type: space
       key: space-1
-      title: VxPollBook
-      path: vxpollbook
+      title: VxPollBook User Manual
+      path: vxpollbook-user-manual-current
       default: true
       content:
-        directory: null
+        directory: ./
