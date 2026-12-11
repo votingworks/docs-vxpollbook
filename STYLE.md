@@ -263,7 +263,9 @@ into GitBook.
 - **PB-1102** A space between a number and its unit: "3⅛ in", "230 ft",
   "64 GB".
 - **PB-1103** An en dash for ranges: "2–3 poll books".
-- **PB-1104** An em dash without spaces in prose.
+- **PB-1104** An em dash without spaces in prose:
+  "in each poll book—a warning sign". Not a hyphen or an en dash with
+  spaces around it: "in each poll book - a warning sign".
 - **PB-1105** "e.g.," and "i.e.," with a comma. Not "ex." or "aka".
 - **PB-1106** The Oxford comma: "name, address, and voter ID".
 
